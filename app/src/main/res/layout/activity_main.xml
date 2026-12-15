@@ -15,7 +15,7 @@
             android:id="@+id/idbuscar"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Nº de registro (1 a 10)"
+            android:hint="Del 1 al 10 "
             android:inputType="number" />
 
         <Button
